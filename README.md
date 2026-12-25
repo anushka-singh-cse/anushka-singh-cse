@@ -1,4 +1,4 @@
-```html
+
 <h1 align="center">Hi 👋, I'm Anushka Singh</h1>
 
 <h3 align="center">Computer Science Engineering Student | Aspiring Software Developer | Java & Python Learner</h3>
